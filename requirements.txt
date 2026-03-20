@@ -1,3 +1,6 @@
 pre-commit==4.5.*
 jsonargparse[signatures]==4.47.*
 matplotlib==3.10.*
+torch==2.10.*
+torchvision==0.25.*
+huggingface-hub==1.7.*

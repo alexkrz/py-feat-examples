@@ -1,6 +1,6 @@
-# vscode-python-template
+# py-feat-examples
 
-A Template for Python Programming in VSCode
+Try examples from the py-feat repository
 
 ## Setup
 
